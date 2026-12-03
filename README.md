@@ -3,10 +3,11 @@
 Mineur OpenCL pour MFCoin 2.0, cartes AMD.
 Comme pour le mineur officiel, il faut un node lancé avec `--enable-pow-rpc`.
 
-Vega 56/64 : ~3,0 GH/s · RX 580 8 Go : ~1,5-1,7 GH/s (Ubuntu 22.04, pilote amdgpu + OpenCL)
+Testé sur Vega 56 (~3,0 GH/s) et RX 580 8 Go (~1,5-1,7 GH/s), Ubuntu 22.04, pilote amdgpu + OpenCL.
 
-Cartes reconnues : RX 400/500, Vega, Radeon VII, RX 5000, RX 6000 (et plus anciennes).
-Pas encore les RX 7000/9000. Si votre carte n'est pas reconnue, le mineur affiche son nom : envoyez-le.
+Devrait aussi marcher (pas encore testé) : autres RX 400/500, Vega 64, Radeon VII, RX 5000, RX 6000.
+Pas les RX 7000/9000 pour l'instant. Si votre carte n'est pas reconnue, le mineur affiche son nom : envoyez-le.
+Un retour (carte, système, GH/s) aide à compléter la liste.
 
 ## Installation (Ubuntu ou HiveOS)
 
@@ -20,7 +21,7 @@ chmod +x mfcoin-amd-miner
 
 ## Lancement
 
-Une instance par carte :
+Une commande par carte : `--device 0` pour la 1re carte, `--device 1` pour la 2e, etc.
 
 ```
 ./mfcoin-amd-miner --rpc http://127.0.0.1:10091 --device 0
