@@ -21,12 +21,13 @@ chmod +x mfcoin-amd-miner
 
 ## Lancement
 
-Une commande par carte : `--device 0` pour la 1re carte, `--device 1` pour la 2e, etc.
+Une seule commande, toutes les cartes AMD du rig minent :
 
 ```
-./mfcoin-amd-miner --rpc http://127.0.0.1:10091 --device 0
-./mfcoin-amd-miner --rpc http://127.0.0.1:10091 --device 1
+./mfcoin-amd-miner --rpc http://127.0.0.1:10091
 ```
+
+Une carte seulement : ajouter `--device 0` (1re carte), `--device 1` (2e)… Toutes les options : `--help`.
 
 Cartes AMD uniquement. Le mineur ne demande ni clé ni adresse : il parle seulement à votre node.
 
